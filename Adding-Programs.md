@@ -2,7 +2,7 @@ For each program, a python script must be written for it. These scripts must be 
 
 ### Example
 
-Let's assume we want to add a configuration for a program named `example`. The script should have the same name as the program named suffixed with '.py' (`example.py` in this case) and the class should do the same (`class example` in this case)
+Let's assume we want to add a configuration for a program named `example`. The script should have the same name as the program name suffixed with '.py' (`example.py` in this case) and the class should do the same (`class example` in this case)
 
 ````python
 from .template import ProgDef
