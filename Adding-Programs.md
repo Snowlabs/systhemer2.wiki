@@ -48,7 +48,7 @@ button {
 ````
 
 Here is how we would define the `init()` function for such a file. For more info, view the API
-definitions in the sidebar. The rules are defined using regex. For help with regex, regex101.com is recommended.
+definitions in the sidebar. The rules are defined using regex. For help with regex, [regex101.com](https://regex101.com) is recommended.
 
 ````python
     # self.config is of type ConfigElement
